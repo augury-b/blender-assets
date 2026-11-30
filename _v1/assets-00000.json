@@ -17,11 +17,13 @@
       },
       "meta": {
         "catalog_id": "9b4b7317-0790-5978-8973-b3a190906df1",
+        "preferred_import_method": "APPEND",
         "tags": [
           "Augury",
           "Material",
           "Shader"
-        ]
+        ],
+        "author": "Augury"
       }
     },
     {
@@ -39,12 +41,14 @@
       },
       "meta": {
         "catalog_id": "9b4b7317-0790-5978-8973-b3a190906df1",
+        "preferred_import_method": "APPEND",
         "tags": [
           "Augury",
           "Material",
           "Procedural",
           "Shader"
-        ]
+        ],
+        "author": "Augury"
       }
     },
     {
@@ -62,34 +66,36 @@
       },
       "meta": {
         "catalog_id": "9b4b7317-0790-5978-8973-b3a190906df1",
+        "preferred_import_method": "APPEND",
         "tags": [
           "Augury",
           "Material",
           "Shader"
-        ]
+        ],
+        "author": "Augury"
       }
     }
   ],
   "files": [
     {
       "path": "assets/Materials/hello Gold.blend",
-      "size_in_bytes": 122085,
-      "hash": "SHA256:61b6399b90e29e8096cb9f37dc743122b6a0185f77a92bd5a576cf5038d8a084",
-      "blender_version": "5.2.44",
+      "size_in_bytes": 119958,
+      "hash": "SHA256:865bdfacf649417c5f99f76f7c896bf362dceab61af14f913303d84e27e6217e",
+      "blender_version": "5.2.45",
       "url": "assets/Materials/hello%20Gold.blend"
     },
     {
       "path": "assets/Materials/recursive vornoi.blend",
-      "size_in_bytes": 165185,
-      "hash": "SHA256:b196255fe3c17092fb07d116641ada86a0a4835d7c8e728aaa4e538636394ba5",
-      "blender_version": "5.2.44",
+      "size_in_bytes": 161804,
+      "hash": "SHA256:c0f8c40faf875ace13462c225bb0963ff934d722601dd8ae197d231d2cfadb31",
+      "blender_version": "5.2.45",
       "url": "assets/Materials/recursive%20vornoi.blend"
     },
     {
       "path": "assets/Materials/yt material tutorial.blend",
-      "size_in_bytes": 136820,
-      "hash": "SHA256:c538ef983c834690e7aa740925453891b4a040a7cd99bb9de7f0cc63d29fa7f8",
-      "blender_version": "5.2.44",
+      "size_in_bytes": 133808,
+      "hash": "SHA256:96ffc2cdb9ffac28ffca380e3609b15acfc2aee54b4586fcbf14c1883c1406f8",
+      "blender_version": "5.2.45",
       "url": "assets/Materials/yt%20material%20tutorial.blend"
     }
   ]
