@@ -2,7 +2,7 @@
   "api_versions": {
     "v1": {
       "url": "_v1/asset-index.json",
-      "hash": "SHA256:3082de809c614ea99d187292b8d8ca5fe8f5300be2d9c17ed49d84a0d366a68d"
+      "hash": "SHA256:1ccef5f9a792e61d116b4a47e335150f8be8d7cb9dc9c80b5136b17b8420f83d"
     }
   },
   "name": "Augury Blender Asset Library",
