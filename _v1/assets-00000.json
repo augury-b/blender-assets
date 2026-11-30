@@ -9,11 +9,11 @@
         "assets/Materials/hello Gold.blend"
       ],
       "bl_versions": {
-        "min": "5.2"
+        "min": "5.3"
       },
       "thumbnail": {
         "url": "assets/Materials/hello%20Gold_thumbnails/Material/hello-gold-v1.webp",
-        "hash": "SHA256:fed5ca1dbba64885940b2a59271bd10962e3feeb5a792786412bd8d0e56eab51"
+        "hash": "SHA256:346b1316898855ca19c931765473702dad4e2404beb74f5e38c13aea14311115"
       },
       "meta": {
         "catalog_id": "9b4b7317-0790-5978-8973-b3a190906df1",
@@ -33,11 +33,11 @@
         "assets/Materials/recursive vornoi.blend"
       ],
       "bl_versions": {
-        "min": "5.2"
+        "min": "5.3"
       },
       "thumbnail": {
         "url": "assets/Materials/recursive%20vornoi_thumbnails/Material/recursive-voronoi-v1.webp",
-        "hash": "SHA256:82b3c347ef39913a1a59666b8a3c0772bf55d4bbdfd1865c5aa00e6414a3f196"
+        "hash": "SHA256:79abe31ee4eef098e424c50a82381286615b80799771ad7a36660222dbc9f954"
       },
       "meta": {
         "catalog_id": "9b4b7317-0790-5978-8973-b3a190906df1",
@@ -58,11 +58,11 @@
         "assets/Materials/yt material tutorial.blend"
       ],
       "bl_versions": {
-        "min": "5.2"
+        "min": "5.3"
       },
       "thumbnail": {
         "url": "assets/Materials/yt%20material%20tutorial_thumbnails/Material/subscribe-to-augury.webp",
-        "hash": "SHA256:573bed19504080a0a0e7d0b4924964c95c01f2e2c0cbc680019f7c90bbfa24d0"
+        "hash": "SHA256:1184e5685adc19362dbf9149cae3273dea72fec22d7793932e89cc7067dffe11"
       },
       "meta": {
         "catalog_id": "9b4b7317-0790-5978-8973-b3a190906df1",
@@ -79,23 +79,23 @@
   "files": [
     {
       "path": "assets/Materials/hello Gold.blend",
-      "size_in_bytes": 119958,
-      "hash": "SHA256:865bdfacf649417c5f99f76f7c896bf362dceab61af14f913303d84e27e6217e",
-      "blender_version": "5.2.45",
+      "size_in_bytes": 84271,
+      "hash": "SHA256:2af82431d551c6f4d0c5c3bfea3aabc7fdfec3de05d57fecce64e7501125138f",
+      "blender_version": "5.3.31",
       "url": "assets/Materials/hello%20Gold.blend"
     },
     {
       "path": "assets/Materials/recursive vornoi.blend",
-      "size_in_bytes": 161804,
-      "hash": "SHA256:c0f8c40faf875ace13462c225bb0963ff934d722601dd8ae197d231d2cfadb31",
-      "blender_version": "5.2.45",
+      "size_in_bytes": 15858583,
+      "hash": "SHA256:6f7e2aacfcde356a10f51dc7da92e5dcee763b61553478bf5aae19a852bcd6ed",
+      "blender_version": "5.3.31",
       "url": "assets/Materials/recursive%20vornoi.blend"
     },
     {
       "path": "assets/Materials/yt material tutorial.blend",
-      "size_in_bytes": 133808,
-      "hash": "SHA256:96ffc2cdb9ffac28ffca380e3609b15acfc2aee54b4586fcbf14c1883c1406f8",
-      "blender_version": "5.2.45",
+      "size_in_bytes": 94272,
+      "hash": "SHA256:bc0631e9f6e246481ff58ce8e8a467c178274f04cfa84ff8bec00b43b8e58bde",
+      "blender_version": "5.3.31",
       "url": "assets/Materials/yt%20material%20tutorial.blend"
     }
   ]
