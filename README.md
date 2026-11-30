@@ -34,3 +34,11 @@ Assets in this library are stamped with `preferred_import_method = APPEND`.
 * **Geometry Nodes (`Selectors`, `Generators`, `Deformers`):** Parametric rigs, procedural asset generators, and modifier setups.
 * **Models:** Production props and assemblies with packed dependencies.
 * **Compositor (`Node Groups`):** Reusable compositing effects and utilities.
+
+---
+
+## 🌐 Want to Make Your Own?
+
+Want to host your own free Blender 5.2+ Remote Asset Library on GitHub Pages? Check out the starter template repository:
+
+👉 **[augury-b/blender-remote-template](https://github.com/augury-b/blender-remote-template)** — click **"Use this template"** and follow the quick start guide to set up your own library in minutes.
